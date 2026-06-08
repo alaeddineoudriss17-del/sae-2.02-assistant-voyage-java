@@ -1,0 +1,121 @@
+/* ==============================< Couleurs & fonds >============================== */
+
+* {
+    /* Variables globales */
+    -fx-panneau-clair: #F2F2F2;
+    -fx-panneau-fonce: #E4E4E4;
+}
+
+#left-panel {
+    -fx-background-color: -fx-panneau-clair;
+}
+
+#right-panel {
+    -fx-background-color: transparent;
+}
+
+
+/* ==============================< Barre des onglets >============================== */
+
+.tab-pane .tab-header-background {
+    -fx-background-color: -fx-panneau-fonce;
+}
+
+.tab-pane .tab-header-area {
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+.tab {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 25px 15px;
+    -fx-opacity: 0.4;
+    -fx-cursor: hand;
+}
+#right-panel .tab-header-area .headers-region {
+    -fx-alignment: STRETCH;
+
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-background-color: transparent;
+    -fx-effect: none;
+}
+
+
+/* ==============================< Onglet actif >============================== */
+
+.tab:selected {
+    -fx-background-color: -fx-panneau-clair;
+    
+    -fx-background-radius: 0 0 20px 20px;
+    -fx-opacity: 1.0;
+}
+
+.tab:focus {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.tab-pane > .tab-header-area > .control-buttons-tab {
+    -fx-padding: 0;
+    -fx-opacity: 0;
+    -fx-max-width: 0;
+}
+
+
+/* ==============================< Panneau de gauche >============================== */
+
+.co2-banner {
+    -fx-background-color: #DEF2E6; 
+    -fx-background-radius: 15px;
+    -fx-padding: 15px;
+    -fx-border-color: #C1E1CE;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+}
+
+#lamp-icon {
+    -fx-fill: #F2C94C; 
+    -fx-font-size: 24px;
+    -fx-effect: dropshadow(gaussian, rgba(242, 201, 76, 0.3), 5, 0, 0, 0);
+}
+
+.co2-text {
+    -fx-text-fill: #1E4620;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.search-bar {
+    -fx-background-color: white;
+    -fx-background-radius: 25px; 
+    -fx-padding: 12px 20px; 
+    -fx-font-size: 15px;
+    -fx-border-color: #CCCCCC;
+    -fx-border-width: 1px;
+    -fx-border-radius: 25px; 
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 5, 0, 0, 1);
+}
+
+.search-bar:focused {
+    -fx-border-color: #888888;
+}
+
+.switch-btn {
+    /* on retire le fond du bouton pour garder que l'icone */
+    -fx-background-color: transparent; 
+    -fx-cursor: hand; 
+}
+
+.switch-btn:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 1);
+}
+
+.switch-btn:focused {
+    /* Supprime totalement l'effet de clic par défaut sur le bouton d'inversion */
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-background-color: transparent;
+    -fx-effect: none;
+}
